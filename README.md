@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E86C1&center=true&vCenter=true&width=800&lines=Dhinithya+Verma+%3A%3A+Backend+Engineer;Specializing+in+Distributed+Systems+%26+Microservices;Java+%7C+Spring+Boot+%7C+Kafka+%7C+Cloud" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E86C1&center=true&vCenter=true&width=800&lines=Dhinithya+Verma+%3A%3A+Backend+Engineer;Java+%7C+Spring+Boot+%7C+Microservices;Event-Driven+Systems+%7C+Distributed+Systems" alt="Typing SVG" />
 
 <br/>
 
@@ -17,111 +17,247 @@
 
 ## 👋 About Me
 
-<img align="right" src="https://i.pinimg.com/originals/e8/f4/53/e8f453469a3ec97ecd354df465d73913.gif" height="160" alt="coding gif"/>
+Backend Engineer and MCA student at **IIPS DAVV**, focused on building backend systems with **Java, Spring Boot, microservices, and event-driven architectures**.
 
-Backend Engineer and MCA student at **IIPS DAVV**, specializing in **Java & Spring Boot**.  
-I focus on building **scalable, maintainable, and production-ready backend systems** with clean architecture, secure APIs, and efficient data handling.
+I enjoy working beyond traditional CRUD applications—designing secure APIs, asynchronous workflows, distributed services, observability pipelines, and data-intensive backend systems.
 
-I enjoy moving beyond simple CRUD apps to solve **distributed system problems**—from event-driven architectures using Kafka to observability with Zipkin.
-
-<br clear="right"/>
+My primary engineering interests include **backend architecture, distributed systems, system design, security, and developer infrastructure**.
 
 ---
 
-### 🛠️ Technical Arsenal
+## 🛠️ Technical Stack
 
-| **Core & Security** | **Distributed Systems** | **Data & DevOps** |
-| :--- | :--- | :--- |
-| ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| ![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) | ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) | ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white) |
-| ![Keycloak](https://img.shields.io/badge/Keycloak-add8e6?style=flat-square&logo=keycloak&logoColor=black) | ![Zipkin](https://img.shields.io/badge/Zipkin-orange?style=flat-square&logo=zipkin&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=spring-security&logoColor=white) | ![Microservices](https://img.shields.io/badge/Microservices-black?style=flat-square) | ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
-| ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white) | | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
----
+### Backend & Security
 
-## 🚀 Featured Engineering Projects
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square\&logo=spring-boot\&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square\&logo=spring-security\&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-add8e6?style=flat-square\&logo=keycloak\&logoColor=black)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square\&logo=apache-maven\&logoColor=white)
 
-### 🪵 DOCore — Distributed Log Aggregation
-**Role:** Backend Engineer | **Tech:** `Spring Boot` `Kafka` `Zipkin` `Elasticsearch`
+### Distributed & Event-Driven Systems
 
-A scalable observability platform designed to centralize logs from multiple microservices in real-time.
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square\&logo=apache-kafka\&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square\&logo=rabbitmq\&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-black?style=flat-square)
+![Zipkin](https://img.shields.io/badge/Zipkin-orange?style=flat-square\&logo=zipkin\&logoColor=white)
 
-#### 🔍 What I Built
-- **Event-Driven Pipeline:** Implemented **Apache Kafka** to buffer high-velocity log data from various services.
-- **Distributed Tracing:** Integrated **Zipkin** to trace requests across microservice boundaries (`TraceID` / `SpanID`).
-- **Log Indexing:** Consumed logs and indexed them into **Elasticsearch** for rapid querying.
+### Data, Infrastructure & Tools
 
-🔗 **Repository:** [Link to DOCore](https://github.com/vDhinithya/DOCore)
-
----
-
-### 🏋️‍♂️ Fit Pilot — AI-Powered Microservices
-**Role:** Backend Engineer | **Tech:** `Spring Boot` `RabbitMQ` `Keycloak` `Gemini AI`
-
-A modular fitness tracking application integrating Generative AI for personalized workout insights.
-
-#### 🔍 What I Built
-- **Microservices Architecture:** Decomposed system into Auth, Workout, and Analytics services.
-- **Async Processing:** Used **RabbitMQ** to decouple heavy AI analysis tasks from user-facing APIs.
-- **AI Integration:** Leveraged Google's **Gemini API** to analyze workout data and generate summaries.
-- **Security:** Centralized IAM using **Keycloak**.
-
-🔗 **Repository:** [Link to FitPilot](https://github.com/vDhinithya/FitPilot)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square\&logo=elasticsearch\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)
 
 ---
 
-### 🏗️ Job For Real — Scalable Job Portal
-**Role:** Backend Engineer | **Tech:** `Java 21` `Spring Security` `MongoDB` `Docker`
+## ⚙️ Engineering Focus
 
-A production-style backend supporting multiple user roles and high data interaction.
-
-#### 🔍 What I Built
-- **RBAC Security:** Implemented secure authentication flows for **Admin**, **Recruiter**, and **Job Seeker**.
-- **Optimization:** Designed MongoDB schemas optimized for read-heavy operations with pagination and indexing.
-- **Clean Architecture:** Strictly followed Controller → Service → Repository pattern.
-
-🔗 **Repository:** [Link to JobForReal](https://github.com/vDhinithya/JobforReal)
-
----
-
-
-### 📓 Journal App — Secure Personal Journal
-**Role:** Backend Engineer | **Tech:** `Spring Boot` `MongoDB` `Spring Security` `REST API`
-
-A privacy-focused backend service designed to ensure data security and integrity for personal journaling.
-
-#### 🔍 What I Built
-- **Secure Auth:** Implemented JWT-based authentication to secure user data and endpoints.
-- **Data Integrity:** Utilized Spring's `@Transactional` to ensure atomicity across complex database operations.
-- **API Design:** Built strict RESTful APIs with centralized exception handling and input validation.
-
-🔗 **Repository:** [Link to Journal App](https://github.com/vDhinithya/Journal_App)
+* **Backend Development** — RESTful APIs, modular Spring Boot applications, validation, exception handling
+* **Security** — JWT authentication, RBAC, Spring Security, Keycloak, OTP-based workflows
+* **Microservices** — Service decomposition, inter-service communication, centralized authentication
+* **Event-Driven Architecture** — Kafka and RabbitMQ for asynchronous and decoupled processing
+* **Distributed Systems** — Request tracing, event pipelines, service boundaries, fault isolation
+* **Data Engineering** — MongoDB schema design, indexing, pagination, Elasticsearch-based search
+* **Observability** — Centralized logging, distributed tracing, TraceID/SpanID correlation
+* **AI Integration** — Integrating LLM capabilities into backend workflows
 
 ---
 
-## 📌 What I Bring as a Backend Engineer
+# 🚀 Featured Engineering Projects
 
-✔ **Strong Fundamentals:** Deep understanding of Java Memory Management & Spring Context.
-✔ **System Design:** Experience with Event-Driven Architecture and Microservices patterns.
-✔ **Security Mindset:** Proficiency in JWT, OAuth2, and Role-Based Access Control.
-✔ **Production Focus:** Writing clean, testable, and Dockerized code.
+## 🪵 DOCore — Distributed Observability & Log Aggregation
+
+**Role:** Backend Engineer
+**Tech:** `Java` `Spring Boot` `Kafka` `Elasticsearch` `Zipkin`
+
+DOCore is a distributed observability platform designed to collect, transport, index, and query logs from multiple services while providing distributed request tracing.
+
+### Architecture
+
+```mermaid
+flowchart LR
+    A[Microservices] --> B[DOCore Java SDK]
+    B --> C[Kafka]
+    C --> D[Log Processing]
+    D --> E[(Elasticsearch)]
+
+    A -.-> F[Zipkin]
+    F --> G[Distributed Tracing]
+
+    style A fill:#f5f5f5,stroke:#333
+    style B fill:#e8f4fd,stroke:#2E86C1
+    style C fill:#f5f5f5,stroke:#333
+    style D fill:#f5f5f5,stroke:#333
+    style E fill:#e8f5e9,stroke:#2E7D32
+    style F fill:#fff3e0,stroke:#EF6C00
+    style G fill:#fff3e0,stroke:#EF6C00
+```
+```mermaid
+flowchart TB
+    subgraph Services["Application Services"]
+        A[Service A]
+        B[Service B]
+        C[Service C]
+    end
+
+    subgraph DOCore["DOCore"]
+        SDK[DOCore Java SDK]
+        K[Apache Kafka]
+        P[Log Processing]
+        ES[Elasticsearch]
+    end
+
+    subgraph Tracing["Distributed Tracing"]
+        Z[Zipkin]
+    end
+
+    A --> SDK
+    B --> SDK
+    C --> SDK
+
+    SDK --> K
+    K --> P
+    P --> ES
+
+    A -.-> Z
+    B -.-> Z
+    C -.-> Z
+```
+
+### 🔍 Engineering Work
+
+* Designed an **event-driven log ingestion pipeline** using Apache Kafka to decouple log producers from downstream processing.
+* Integrated **Elasticsearch** for indexing and querying structured application logs.
+* Implemented **distributed tracing** with Zipkin using `TraceID` and `SpanID` correlation across service boundaries.
+* Designed the system around independently scalable ingestion and processing components.
+* Built a **Java SDK** to simplify integration of DOCore with backend services.
+* Currently testing and refining the SDK integration and overall platform workflow.
+
+🔗 **Repository:** [DOCore](https://github.com/vDhinithya/DOCore)
 
 ---
 
-## 📈 GitHub Stats
+## 🏋️ FitPilot — AI-Powered Fitness Microservices
+
+**Role:** Backend Engineer
+**Tech:** `Spring Boot` `RabbitMQ` `Keycloak` `Gemini AI`
+
+FitPilot is a modular fitness platform that uses microservices and asynchronous processing to provide AI-powered workout insights.
+
+### Architecture
+```mermaid
+flowchart TB
+    A[Client] --> B[Backend Services]
+
+    B --> C[Auth Service]
+    B --> D[Workout Service]
+    B --> E[Analytics Service]
+
+    C --> F[Keycloak]
+
+    D --> G[RabbitMQ]
+    E --> G
+
+    G --> H[AI Processing]
+    H --> I[Gemini API]
+```
+### 🔍 Engineering Work
+
+* Decomposed the application into independent backend services around authentication, workouts, and analytics.
+* Used **RabbitMQ** to introduce asynchronous processing and decouple AI workloads from user-facing APIs.
+* Integrated **Google Gemini** for AI-powered workout analysis and personalized insights.
+* Centralized authentication and identity management using **Keycloak**.
+* Designed service boundaries to keep domain responsibilities isolated.
+
+🔗 **Repository:** [FitPilot](https://github.com/vDhinithya/FitPilot)
+
+---
+
+## 🏗️ Job For Real — Job Portal Backend
+
+**Role:** Backend Engineer
+**Tech:** `Java 21` `Spring Boot` `Spring Security` `MongoDB` `Docker`
+
+A scalable job portal backend supporting applicants, employers, and administrators through secure REST APIs and role-specific workflows.
+
+### 🔍 Engineering Work
+
+* Developed **20+ RESTful APIs** covering user management, job postings, applications, profiles, notifications, and administrative workflows.
+* Implemented **Spring Security with JWT authentication and RBAC** across three roles: `APPLICANT`, `EMPLOYER`, and `ADMIN`.
+* Added **BCrypt password hashing**, OTP-based email verification, and password recovery workflows.
+* Designed MongoDB collections and access patterns for read-heavy operations.
+* Implemented pagination and indexing for efficient data retrieval.
+* Followed a layered architecture separating **Controller → Service → Repository** responsibilities.
+* Containerized the backend using Docker for reproducible deployment.
+
+🔗 **Repository:** [Job For Real](https://github.com/vDhinithya/JobforReal)
+
+---
+
+## 📓 Journal App — Secure Personal Journal
+
+**Role:** Backend Engineer
+**Tech:** `Spring Boot` `MongoDB` `Spring Security` `REST API`
+
+A secure REST backend for personal journaling with authenticated access and protected user data.
+
+### 🔍 Engineering Work
+
+* Implemented JWT-based authentication and authorization.
+* Protected user-specific resources through Spring Security.
+* Designed RESTful APIs with validation and centralized exception handling.
+* Used MongoDB for persistence and document-oriented data management.
+* Applied transactional boundaries where atomic multi-operation workflows were required.
+
+🔗 **Repository:** [Journal App](https://github.com/vDhinithya/Journal_App)
+
+---
+
+# 🔧 Current Work
+
+### DOCore Java SDK
+
+Building a reusable **Java SDK for DOCore** to simplify integration between backend services and the observability platform.
+
+The SDK is currently undergoing **testing and refinement**, with the goal of making DOCore integration require minimal application-side configuration.
+
+---
+
+# 🧠 What I Bring
+
+* **Backend Engineering:** Java, Spring Boot, REST APIs, modular service design
+* **System Design:** Microservices, event-driven architecture, asynchronous processing
+* **Security:** JWT, Spring Security, RBAC, Keycloak, secure authentication workflows
+* **Distributed Systems:** Kafka, RabbitMQ, distributed tracing, centralized logging
+* **Data:** MongoDB, Elasticsearch, indexing, pagination, data-access design
+* **AI Integration:** Building backend workflows around LLM-based capabilities
+* **Engineering Mindset:** Focus on clean architecture, maintainability, observability, and practical system design
+
+---
+
+# 📈 GitHub
 
 <div align="center">
-<!--<img src="https://github-readme-stats.vercel.app/api?username=vDhinithya&show_icons=true&theme=radical&hide_border=true"/>-->
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=vDhinithya&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Streak Stats"/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vDhinithya&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=vDhinithya&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vDhinithya&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity"/>
+
 </div>
 
 ---
 
-## 🤝 Let’s Connect
+# 🤝 Let's Connect
 
-I’m actively looking for **Backend Engineer / Software Developer** opportunities where I can contribute to impactful systems.
+Open to **Backend Engineer / Software Developer** opportunities focused on Java, Spring Boot, microservices, distributed systems, and backend infrastructure.
 
-📧 **Email:** dhinthya12@gmail.com  
-🔗 **LinkedIn:** [Dhinithya Verma](https://www.linkedin.com/in/dhinithya-verma/)
+📧 **Email:** [dhinthya12@gmail.com](mailto:dhinthya12@gmail.com)
+🔗 **LinkedIn:** [Dhinithya Verma](https://www.linkedin.com/in/dhinithya-verma-b72060329/)
+
+<div align="center">
+
+### Building backend systems, one service at a time. 🚀
+
+</div>
