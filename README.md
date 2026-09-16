@@ -1,6 +1,8 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E86C1&center=true&vCenter=true&width=800&lines=Dhinithya+Verma+%3A%3A+Backend+Engineer;Java+%7C+Spring+Boot+%7C+Microservices;Event-Driven+Systems+%7C+Distributed+Systems" alt="Typing SVG" />
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="500">
+
 
 <br/>
 
@@ -15,7 +17,7 @@
 
 <br/>
 
-## 👋 About Me
+##  About Me
 
 Backend Engineer and MCA student at **IIPS DAVV**, focused on building backend systems with **Java, Spring Boot, microservices, and event-driven architectures**.
 
@@ -65,9 +67,9 @@ My primary engineering interests include **backend architecture, distributed sys
 
 ---
 
-# 🚀 Featured Engineering Projects
+#  Featured Engineering Projects
 
-## 🪵 DOCore — Distributed Observability & Log Aggregation
+##  DOCore — Distributed Observability & Log Aggregation
 
 **Role:** Backend Engineer
 **Tech:** `Java` `Spring Boot` `Kafka` `Elasticsearch` `Zipkin`
@@ -126,7 +128,7 @@ flowchart TB
     C -.-> Z
 ```
 
-### 🔍 Engineering Work
+###  Engineering Work
 
 * Designed an **event-driven log ingestion pipeline** using Apache Kafka to decouple log producers from downstream processing.
 * Integrated **Elasticsearch** for indexing and querying structured application logs.
@@ -139,7 +141,7 @@ flowchart TB
 
 ---
 
-## 🏋️ FitPilot — AI-Powered Fitness Microservices
+##  FitPilot — AI-Powered Fitness Microservices
 
 **Role:** Backend Engineer
 **Tech:** `Spring Boot` `RabbitMQ` `Keycloak` `Gemini AI`
@@ -175,14 +177,14 @@ flowchart TB
 
 ---
 
-## 🏗️ Job For Real — Job Portal Backend
+##  Job For Real — Job Portal Backend
 
 **Role:** Backend Engineer
 **Tech:** `Java 21` `Spring Boot` `Spring Security` `MongoDB` `Docker`
 
 A scalable job portal backend supporting applicants, employers, and administrators through secure REST APIs and role-specific workflows.
 
-### 🔍 Engineering Work
+###  Engineering Work
 
 * Developed **20+ RESTful APIs** covering user management, job postings, applications, profiles, notifications, and administrative workflows.
 * Implemented **Spring Security with JWT authentication and RBAC** across three roles: `APPLICANT`, `EMPLOYER`, and `ADMIN`.
@@ -196,14 +198,14 @@ A scalable job portal backend supporting applicants, employers, and administrato
 
 ---
 
-## 📓 Journal App — Secure Personal Journal
+##  Journal App — Secure Personal Journal
 
 **Role:** Backend Engineer
 **Tech:** `Spring Boot` `MongoDB` `Spring Security` `REST API`
 
 A secure REST backend for personal journaling with authenticated access and protected user data.
 
-### 🔍 Engineering Work
+###  Engineering Work
 
 * Implemented JWT-based authentication and authorization.
 * Protected user-specific resources through Spring Security.
@@ -215,7 +217,7 @@ A secure REST backend for personal journaling with authenticated access and prot
 
 ---
 
-# 🔧 Current Work
+#  Current Work
 
 ### DOCore Java SDK
 
