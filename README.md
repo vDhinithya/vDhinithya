@@ -1,12 +1,12 @@
 <div align="center">
 
-  <!-- TOP WAVING BANNER -->
+  
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:1e1b4b,100:6b21a8&height=170&section=header&animation=fadeIn" width="100%" alt="Top wave header" />
 
-  <!-- TYPING SVG -->
+  
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Dhinithya+Verma+%3A%3A+Backend+Engineer;Java+%7C+Spring+Boot+%7C+Microservices;Event-Driven+Systems+%7C+Distributed+Systems" alt="Typing SVG" />
 
-  <!-- YOUR BANNER IMAGE -->
+  
   <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="500" alt="Backend banner" />
 
   <br/>
@@ -270,6 +270,6 @@ Open to **Backend Engineer / Software Developer** opportunities focused on Java,
 
 ### Building backend systems, one service at a time. 🚀
 
-  <!-- BOTTOM WAVING BANNER -->
+  
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:1e1b4b,100:6b21a8&height=140&section=footer&animation=fadeIn" width="100%" alt="Bottom wave footer" />
 </div>
